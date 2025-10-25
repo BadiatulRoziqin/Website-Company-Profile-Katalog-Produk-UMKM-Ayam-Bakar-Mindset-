@@ -1,0 +1,3 @@
+Files to delete:
+- app/Models/Gallery.php
+- app/Http/Controllers/Admin/GalleryController.php
